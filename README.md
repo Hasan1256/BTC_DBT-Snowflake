@@ -1,6 +1,22 @@
-Welcome to your new dbt project!
+# 📊 Bitcoin Analytics Pipeline — Snowflake + dbt
 
-### Using the starter project
+## Overview
+This project implements an **analytics engineering pipeline** on **Snowflake** using **dbt** to transform raw Bitcoin blockchain data into **governed, tested analytical models**. The pipeline focuses on **incremental ingestion**, **JSON processing**, **Python-based transformations**, and **data quality enforcement** to identify **high-value (“whale”) Bitcoin transactions** and convert them into USD metrics.
+
+---
+
+## Tech Stack
+- **Data Warehouse:** Snowflake  
+- **Transformation Layer:** dbt (SQL + Python models)  
+- **Version Control:** Git  
+- **CI/CD:** Git-based dbt workflows  
+- **Languages:** SQL, Python (pandas, simplejson)
+
+---
+
+## Data Architecture
+
+
 
 Try running the following commands:
 - dbt run
